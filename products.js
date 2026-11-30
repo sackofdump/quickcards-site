@@ -2,7 +2,7 @@ window.products = [
   {
     "id": 1,
     "name": "Fernando Mendoza (RC) 1st NFL TD - 2026-27 NFL Topps NOW® - Card 136 PRE-SALE",
-    "price": 5.74,
+    "price": 7.47,
     "image": "https://i.ebayimg.com/images/g/LOwAAeSw2kRrBMRd/s-l300.png",
     "url": "https://www.ebay.com/itm/168882949691",
     "category": "topps-now",
@@ -4689,7 +4689,7 @@ window.products = [
     "badge": null,
     "discount": null,
     "numbered": false,
-    "stock": 0
+    "stock": 1
   },
   {
     "id": 392,
