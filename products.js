@@ -14,7 +14,7 @@ window.products = [
   {
     "id": 2,
     "name": "06/50* Jackson Chourio - WORLD SERIES Brewers 2026 MLB Topps NOW® - Card 813",
-    "price": 319.2,
+    "price": 399,
     "image": "https://i.ebayimg.com/images/g/JycAAeSwygdrBJDD/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168882731746",
     "category": "topps-now",
@@ -26,7 +26,7 @@ window.products = [
   {
     "id": 3,
     "name": "05/10* Aaron Ashby WORLD SERIES - 2026 MLB Topps NOW® - Card 819 Brewers",
-    "price": 239.2,
+    "price": 299,
     "image": "https://i.ebayimg.com/images/g/h64AAeSwa6BrBJBQ/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168882730413",
     "category": "topps-now",
@@ -38,7 +38,7 @@ window.products = [
   {
     "id": 4,
     "name": "1/1* Milwaukee Brewers WORLD SERIES - 2026 MLB Topps NOW® - Card 815 ONE OF ONE",
-    "price": 7999.2,
+    "price": 9999,
     "image": "https://i.ebayimg.com/images/g/DgcAAeSwUuVrBJAN/s-l300.png",
     "url": "https://www.ebay.com/itm/168882729596",
     "category": "topps-now",
@@ -50,7 +50,7 @@ window.products = [
   {
     "id": 5,
     "name": "35/50* Robert Gasser WORLD SERIES - 2026 MLB Topps NOW® - Card 822",
-    "price": 319.2,
+    "price": 399,
     "image": "https://i.ebayimg.com/images/g/oowAAeSwjO1rAhCx/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168878637446",
     "category": "topps-now",
@@ -62,7 +62,7 @@ window.products = [
   {
     "id": 6,
     "name": "25/25* Jackson Chourio 2 RUN HR Post Record - 2026 MLB Topps NOW® - Card 758",
-    "price": 239.2,
+    "price": 299,
     "image": "https://i.ebayimg.com/images/g/VakAAeSww~1q6jg0/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168871579146",
     "category": "topps-now",
@@ -74,7 +74,7 @@ window.products = [
   {
     "id": 7,
     "name": "05/50* William Contreras WORLD SERIES Brewers - 2026 MLB Topps NOW® - Card 814",
-    "price": 319.2,
+    "price": 399,
     "image": "https://i.ebayimg.com/images/g/g6wAAeSw9FFq~cq2/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168871313820",
     "category": "topps-now",
@@ -86,7 +86,7 @@ window.products = [
   {
     "id": 8,
     "name": "2/5* William Contreras WORLD SERIES Brewers - 2026 MLB Topps NOW® - Card 814",
-    "price": 799.2,
+    "price": 999,
     "image": "https://i.ebayimg.com/images/g/xEUAAeSwcpVq~cqF/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168871312891",
     "category": "topps-now",
@@ -98,7 +98,7 @@ window.products = [
   {
     "id": 9,
     "name": "02/10* Aaron Ashby 18 SHUTOUT - 2026 MLB Topps NOW® - Card 824 WORLD SERIES",
-    "price": 559.2,
+    "price": 699,
     "image": "https://i.ebayimg.com/images/g/x7kAAeSwsz1q~cou/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168871311131",
     "category": "topps-now",
@@ -110,7 +110,7 @@ window.products = [
   {
     "id": 10,
     "name": "19/25* Tampa Bay Rays / Milwaukee Brewers - WS  2026 MLB Topps NOW® - Card 809",
-    "price": 319.2,
+    "price": 399,
     "image": "https://i.ebayimg.com/images/g/q-EAAeSwiTdq-1jJ/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168867140024",
     "category": "topps-now",
@@ -122,7 +122,7 @@ window.products = [
   {
     "id": 11,
     "name": "06/25* Jackson Chourio 1st PITCH HR - 2026 MLB Topps NOW®  Brewers - Card 791",
-    "price": 399.2,
+    "price": 499,
     "image": "https://i.ebayimg.com/images/g/RPcAAeSwJ3tq-1iC/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168867139358",
     "category": "topps-now",
@@ -134,7 +134,7 @@ window.products = [
   {
     "id": 12,
     "name": "01/25* Christian Yelich - 2026 MLB Topps NOW Milwaukee Brewers Card 782 PARALLEL",
-    "price": 239.2,
+    "price": 299,
     "image": "https://i.ebayimg.com/images/g/z9IAAeSwYQlq-1gi/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168867138128",
     "category": "topps-now",
@@ -146,7 +146,7 @@ window.products = [
   {
     "id": 13,
     "name": "05/25* Milwaukee Brewers WIN NLDS - 2026 MLB Topps NOW® - Card 774 PARALLEL",
-    "price": 303.2,
+    "price": 379,
     "image": "https://i.ebayimg.com/images/g/uHIAAeSwpt9q-1ds/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168867132495",
     "category": "topps-now",
@@ -158,7 +158,7 @@ window.products = [
   {
     "id": 14,
     "name": "34/50* PARALLEL  Jake Bauers / Garrett Mitchell HR 2026 MLB Topps NOW Card 793",
-    "price": 399.2,
+    "price": 499,
     "image": "https://i.ebayimg.com/images/g/M70AAeSwmjdq9lWu/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168858222506",
     "category": "topps-now",
@@ -170,7 +170,7 @@ window.products = [
   {
     "id": 15,
     "name": "14/25* PARALLEL  Jake Bauers - MVP 2026 MLB Topps NOW® - Brewers Card 796",
-    "price": 479.2,
+    "price": 599,
     "image": "https://i.ebayimg.com/images/g/1r0AAeSw7t5q9lVa/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168858221105",
     "category": "topps-now",
@@ -182,7 +182,7 @@ window.products = [
   {
     "id": 16,
     "name": "01/10* BLACK Jake Bauers GO AHEAD HR - 2026 MLB Topps NOW® - Brewers Card 792",
-    "price": 559.2,
+    "price": 699,
     "image": "https://i.ebayimg.com/images/g/JoYAAeSwIEpq9lUc/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168858220335",
     "category": "topps-now",
@@ -194,7 +194,7 @@ window.products = [
   {
     "id": 17,
     "name": "07/10* BLACK Jake Bauers / Garrett Mitchell B2B HR - 2026 MLB Topps NOW Card 793",
-    "price": 559.2,
+    "price": 699,
     "image": "https://i.ebayimg.com/images/g/wkMAAeSw6~hq9lTA/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168858218566",
     "category": "topps-now",
@@ -278,7 +278,7 @@ window.products = [
   {
     "id": 24,
     "name": "31/50* John Blackwell 2025 Topps Now Wisconsin Badgers #51 NCAA Basketball",
-    "price": 39.2,
+    "price": 49,
     "image": "https://i.ebayimg.com/images/g/2T0AAeSw~75q8yqj/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168852571370",
     "category": "topps-now",
@@ -290,7 +290,7 @@ window.products = [
   {
     "id": 25,
     "name": "09/50* Milwaukee Brewers Perfect Bullpen - 2026 MLB Topps NOW® - Card 784",
-    "price": 396,
+    "price": 495,
     "image": "https://i.ebayimg.com/images/g/eDAAAeSwZGpq7hZs/s-l300.png",
     "url": "https://www.ebay.com/itm/168843736143",
     "category": "topps-now",
@@ -302,7 +302,7 @@ window.products = [
   {
     "id": 26,
     "name": "AUTO Sal Frelick #CPA-SF /99 2026 Topps Tier One - Clearly Perfect Autographs",
-    "price": 280,
+    "price": 350,
     "image": "https://i.ebayimg.com/images/g/z20AAeSwX-1q7QQi/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168841957840",
     "category": "other",
@@ -314,7 +314,7 @@ window.products = [
   {
     "id": 27,
     "name": "44/50* Brice Turang - 2026 MLB Topps NOW® Milwaukee Brewers - Card 780",
-    "price": 280,
+    "price": 350,
     "image": "https://i.ebayimg.com/images/g/kbwAAeSw21hq7QOU/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168841947459",
     "category": "topps-now",
@@ -626,7 +626,7 @@ window.products = [
   {
     "id": 53,
     "name": "Patrick Mahomes II #308 RED BORDER - 2026 Heritage NFL Football",
-    "price": 15.98,
+    "price": 19.98,
     "image": "https://i.ebayimg.com/images/g/oggAAeSwlXRq7JJr/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168840990952",
     "category": "football",
@@ -1046,7 +1046,7 @@ window.products = [
   {
     "id": 88,
     "name": "PSA 10 - 1/1 Sal Frelick AUTO PRINTING PLATE Brewers 2024 BOWMAN ROOKIE #CRA-SF",
-    "price": 1560,
+    "price": 1950,
     "image": "https://i.ebayimg.com/images/g/N6YAAeSwndRq61eW/s-l300.png",
     "url": "https://www.ebay.com/itm/168838428024",
     "category": "graded",
@@ -2306,7 +2306,7 @@ window.products = [
   {
     "id": 193,
     "name": "33/50* Jackson Chourio 2 RUN HR Post Record - 2026 MLB Topps NOW® - Card 758",
-    "price": 440,
+    "price": 550,
     "image": "https://i.ebayimg.com/images/g/dsQAAeSwpzNq6jhj/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168835778192",
     "category": "topps-now",
@@ -2318,7 +2318,7 @@ window.products = [
   {
     "id": 194,
     "name": "05/25* William Contreras GO AHEAD HR Postseason 2026 MLB Topps NOW® - Card 759",
-    "price": 600,
+    "price": 750,
     "image": "https://i.ebayimg.com/images/g/dKUAAeSwk3pq6jgA/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168835776145",
     "category": "topps-now",
@@ -3662,7 +3662,7 @@ window.products = [
   {
     "id": 306,
     "name": "/150* Cooper Pratt Milwaukee Brewers #282 Topps 2026 Bowman Chrome",
-    "price": 39.2,
+    "price": 49,
     "image": "https://i.ebayimg.com/images/g/SlMAAeSwTAdq47dU/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168825253508",
     "category": "baseball",
@@ -3674,7 +3674,7 @@ window.products = [
   {
     "id": 307,
     "name": "/250* Cooper Pratt Milwaukee Brewers #282 Topps 2026 Bowman Chrome",
-    "price": 16,
+    "price": 20,
     "image": "https://i.ebayimg.com/images/g/S6gAAeSwFBtq47cI/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168825250401",
     "category": "baseball",
@@ -3794,7 +3794,7 @@ window.products = [
   {
     "id": 317,
     "name": "Aaron Ashby 18 SHUTOUT - 2026 MLB Topps NOW® - Card 824 WORLD SERIES IN HAND",
-    "price": 15.83,
+    "price": 19.79,
     "image": "https://i.ebayimg.com/images/g/VEcAAeSw-EZq4kjl/s-l300.png",
     "url": "https://www.ebay.com/itm/168822863592",
     "category": "topps-now",
@@ -3950,7 +3950,7 @@ window.products = [
   {
     "id": 330,
     "name": "AUTO RELIC* Sal Frelick #PJA-SF Milwaukee Brewers Autograph World Series",
-    "price": 239.2,
+    "price": 299,
     "image": "https://i.ebayimg.com/images/g/OyQAAeSw03Nq3PSU/s-l300.png",
     "url": "https://www.ebay.com/itm/168814136623",
     "category": "baseball",
@@ -3962,7 +3962,7 @@ window.products = [
   {
     "id": 331,
     "name": "Sal Frelick -  Signed Louisville Slugger Black Bat (Beckett)  Milwaukee Brewers",
-    "price": 399.2,
+    "price": 499,
     "image": "https://i.ebayimg.com/images/g/5hUAAeSwGyxo7m0H/s-l300.png",
     "url": "https://www.ebay.com/itm/168814135775",
     "category": "baseball",
@@ -3974,7 +3974,7 @@ window.products = [
   {
     "id": 332,
     "name": "Mascot Factory - Brewers Official MLB Logo Golden Retriever Plush Stuffed Animal",
-    "price": 63.2,
+    "price": 79,
     "image": "https://i.ebayimg.com/images/g/sBkAAeSwm5BqF3e6/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168813968243",
     "category": "baseball",
@@ -3986,7 +3986,7 @@ window.products = [
   {
     "id": 333,
     "name": "AUTO* 025/100* Andrew Fischer #17 - Pulse PARALLEL Milwaukee Brewers Prospect",
-    "price": 55.2,
+    "price": 69,
     "image": "https://i.ebayimg.com/images/g/55oAAeSwgQFqqHeU/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168813965646",
     "category": "baseball",
@@ -3998,7 +3998,7 @@ window.products = [
   {
     "id": 334,
     "name": "PSA 10 Jackson Chourio 2022 Bowman's Best Top Prospect #TP-19 Refractor Brewers",
-    "price": 79.2,
+    "price": 99,
     "image": "https://i.ebayimg.com/images/g/2AgAAeSw0bFqpEMV/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168813964618",
     "category": "graded",
@@ -5906,7 +5906,7 @@ window.products = [
   {
     "id": 493,
     "name": "RELIC* Kenyon Sadiq (RC) #RLR-KS - 2026 Topps Heritage Football NFL",
-    "price": 15.99,
+    "price": 19.99,
     "image": "https://i.ebayimg.com/images/g/l8gAAeSw0sNq2icp/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168809911665",
     "category": "football",
@@ -6446,7 +6446,7 @@ window.products = [
   {
     "id": 538,
     "name": "Jacob Misiorowski (RC) #ASG-15 REFRACTOR - 2026 Topps Update Series MLB",
-    "price": 15.2,
+    "price": 19,
     "image": "https://i.ebayimg.com/images/g/p-QAAeSw5hJq0uaG/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168798195643",
     "category": "baseball",
@@ -6626,7 +6626,7 @@ window.products = [
   {
     "id": 553,
     "name": "142/150* Andrew McCutchen #U91C-44 MOJO REFRACTOR - 2026 Topps Update Series MLB",
-    "price": 16,
+    "price": 20,
     "image": "https://i.ebayimg.com/images/g/TccAAeSwduNq0uJ-/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168798170931",
     "category": "baseball",
@@ -6662,7 +6662,7 @@ window.products = [
   {
     "id": 556,
     "name": "Jake Bauers - MVP 2026 MLB Topps NOW® - Brewers Card 796 IN HAND",
-    "price": 15.98,
+    "price": 19.97,
     "image": "https://i.ebayimg.com/images/g/lQEAAeSwKcxq0ocL/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168797628986",
     "category": "topps-now",
@@ -6686,7 +6686,7 @@ window.products = [
   {
     "id": 558,
     "name": "Jake Bauers / Garrett Mitchell B2B HR - 2026 MLB Topps NOW® - Card 793 IN HAND",
-    "price": 15.98,
+    "price": 19.97,
     "image": "https://i.ebayimg.com/images/g/QHIAAeSwjFNq0QTM/s-l300.png",
     "url": "https://www.ebay.com/itm/168795069431",
     "category": "topps-now",
@@ -6698,7 +6698,7 @@ window.products = [
   {
     "id": 559,
     "name": "Jake Bauers GO AHEAD HR - 2026 MLB Topps NOW® - Brewers Card 792 IN HAND",
-    "price": 15.83,
+    "price": 19.79,
     "image": "https://i.ebayimg.com/images/g/Uk0AAeSwhf9q0QQ4/s-l300.png",
     "url": "https://www.ebay.com/itm/168795069430",
     "category": "topps-now",
@@ -6710,7 +6710,7 @@ window.products = [
   {
     "id": 560,
     "name": "Jackson Chourio 1st PITCH HR - 2026 MLB Topps NOW®  Brewers - Card 791 IN HAND",
-    "price": 15.79,
+    "price": 19.74,
     "image": "https://i.ebayimg.com/images/g/l8QAAeSwRZJq0QSG/s-l300.png",
     "url": "https://www.ebay.com/itm/168795069428",
     "category": "topps-now",
@@ -7070,7 +7070,7 @@ window.products = [
   {
     "id": 590,
     "name": "Christian Yelich - 2026 MLB Topps NOW® - Milwaukee Brewers Card 782 IN HAND",
-    "price": 15.83,
+    "price": 19.79,
     "image": "https://i.ebayimg.com/images/g/8gQAAeSweetqznSg/s-l300.png",
     "url": "https://www.ebay.com/itm/168790425700",
     "category": "topps-now",
@@ -7094,7 +7094,7 @@ window.products = [
   {
     "id": 592,
     "name": "William Contreras - 2026 MLB Topps NOW® - Card 783 Milwaukee Brewers IN HAND",
-    "price": 15.83,
+    "price": 19.79,
     "image": "https://i.ebayimg.com/images/g/7OEAAeSwW6VqznOQ/s-l300.png",
     "url": "https://www.ebay.com/itm/168790418798",
     "category": "topps-now",
@@ -8090,7 +8090,7 @@ window.products = [
   {
     "id": 675,
     "name": "Shohei Ohtani #N43-16 - 2026 Topps Allen &amp; Ginter MLB",
-    "price": 15.98,
+    "price": 19.97,
     "image": "https://i.ebayimg.com/images/g/bLYAAeSwN-VqyYji/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168782023054",
     "category": "baseball",
@@ -8198,7 +8198,7 @@ window.products = [
   {
     "id": 684,
     "name": "Ichiro #167 MINI REFRACTOR - 2026 Topps Allen &amp; Ginter MLB",
-    "price": 15.98,
+    "price": 19.97,
     "image": "https://i.ebayimg.com/images/g/UiAAAeSwJF9qyYes/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168782013429",
     "category": "baseball",
@@ -10046,7 +10046,7 @@ window.products = [
   {
     "id": 838,
     "name": "/50* Jeremiah Cobb 1st PARALLEL #BCP-12 MOJO REFRACTOR - 2026 Topps Bowman Footb",
-    "price": 15.19,
+    "price": 18.99,
     "image": "https://i.ebayimg.com/images/g/bocAAeSw24tqvcF2/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168777544876",
     "category": "baseball",
@@ -10358,7 +10358,7 @@ window.products = [
   {
     "id": 864,
     "name": "Jackson Chourio - Milwaukee Brewers - Blue Sapphire 2025 Topps Bowman Chrome #40",
-    "price": 15.98,
+    "price": 19.97,
     "image": "https://i.ebayimg.com/images/g/wrcAAeSw95dqxQlg/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168769150978",
     "category": "baseball",
@@ -10370,7 +10370,7 @@ window.products = [
   {
     "id": 865,
     "name": "Jackson Chourio (RC) ROOKIE  MOJO - Milwaukee Brewers - #69 2024 Topps Bowman #D",
-    "price": 15.18,
+    "price": 18.97,
     "image": "https://i.ebayimg.com/images/g/IdoAAeSwfTxqxQk9/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168769148248",
     "category": "baseball",
@@ -10382,7 +10382,7 @@ window.products = [
   {
     "id": 866,
     "name": "Jackson Chourio (RC) ROOKIE  MOJO - Milwaukee Brewers - #69 2024 Topps Bowman #C",
-    "price": 15.18,
+    "price": 18.97,
     "image": "https://i.ebayimg.com/images/g/BoIAAeSwSWNqxQkm/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168769147311",
     "category": "baseball",
@@ -10394,7 +10394,7 @@ window.products = [
   {
     "id": 867,
     "name": "Jackson Chourio (RC) ROOKIE  MOJO - Milwaukee Brewers - #69 2024 Topps Bowman #B",
-    "price": 15.18,
+    "price": 18.97,
     "image": "https://i.ebayimg.com/images/g/ohAAAeSw6fBqxQkR/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168769146326",
     "category": "baseball",
@@ -10406,7 +10406,7 @@ window.products = [
   {
     "id": 868,
     "name": "Jackson Chourio (RC) ROOKIE  MOJO - Milwaukee Brewers - #69 2024 Topps Bowman",
-    "price": 15.18,
+    "price": 18.97,
     "image": "https://i.ebayimg.com/images/g/97wAAeSwiglqxQj1/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168769144285",
     "category": "baseball",
@@ -10418,7 +10418,7 @@ window.products = [
   {
     "id": 869,
     "name": "Jackson Chourio - Milwaukee Brewers - 2026 Topps Chrome #51 X-FRACTOR",
-    "price": 15.18,
+    "price": 18.97,
     "image": "https://i.ebayimg.com/images/g/zlcAAeSw-vZqxQi0/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168769140684",
     "category": "baseball",
@@ -10430,7 +10430,7 @@ window.products = [
   {
     "id": 870,
     "name": "Jackson Chourio - Milwaukee Brewers - 2026 Topps Finest #66 DIAMOND REFRACTOR",
-    "price": 14.22,
+    "price": 17.77,
     "image": "https://i.ebayimg.com/images/g/B6cAAeSwVIxqxQh~/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168769135729",
     "category": "baseball",
@@ -10442,7 +10442,7 @@ window.products = [
   {
     "id": 871,
     "name": "Jackson Chourio - Milwaukee Brewers - 2026 Topps Chrome Blue Sapphire #51",
-    "price": 15.18,
+    "price": 18.97,
     "image": "https://i.ebayimg.com/images/g/85gAAeSwD6RqxQhB/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168769131410",
     "category": "baseball",
@@ -10454,7 +10454,7 @@ window.products = [
   {
     "id": 872,
     "name": "Jackson Chourio - Milwaukee Brewers - 2023 Topps Bowman Blue Sapphire #BCP-246",
-    "price": 15.98,
+    "price": 19.97,
     "image": "https://i.ebayimg.com/images/g/om0AAeSw1tRqxQgl/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168769129022",
     "category": "baseball",
@@ -10466,7 +10466,7 @@ window.products = [
   {
     "id": 873,
     "name": "Jackson Chourio - Milwaukee Brewers - 2024 Topps Bowman AI #BAI-16",
-    "price": 15.02,
+    "price": 18.77,
     "image": "https://i.ebayimg.com/images/g/SIkAAeSwf5ZqxQfv/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168769126896",
     "category": "baseball",
@@ -10490,7 +10490,7 @@ window.products = [
   {
     "id": 875,
     "name": "RELIC* Jackson Chourio - Milwaukee Brewers - 2025 Topps Update #JCH",
-    "price": 15.98,
+    "price": 19.97,
     "image": "https://i.ebayimg.com/images/g/JgwAAeSw7bpqxQd7/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168769120126",
     "category": "baseball",
@@ -10766,7 +10766,7 @@ window.products = [
   {
     "id": 898,
     "name": "AUTO* Ricky Money Topps 2024 Bowman Chrome 1st Bowman Prospect CPA-RM Brewers",
-    "price": 51.98,
+    "price": 64.97,
     "image": "https://i.ebayimg.com/images/g/5ecAAeSwoyJqxChg/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168765698786",
     "category": "baseball",
@@ -11930,7 +11930,7 @@ window.products = [
   {
     "id": 995,
     "name": "Josh Hoover #MP-9 MEGA PROSPECTS MOJO REFRACTOR - 2026 Topps Bowman Football NFL",
-    "price": 12.59,
+    "price": 15.74,
     "image": "https://i.ebayimg.com/images/g/R~kAAeSwm0pqvcAr/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168747672372",
     "category": "football",
@@ -11978,7 +11978,7 @@ window.products = [
   {
     "id": 999,
     "name": "Caden Durham 1st Bowman #BCP-80 MOJO REFRACTOR  - 2026 Topps Bowman Football NFL",
-    "price": 15.79,
+    "price": 19.74,
     "image": "https://i.ebayimg.com/images/g/GbYAAeSw1FNqvbU3/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168747569793",
     "category": "football",
@@ -12878,7 +12878,7 @@ window.products = [
   {
     "id": 1074,
     "name": "/250* Andrew Fischer - 2026 Topps Bowman - Minor League Player Of The Year!",
-    "price": 60,
+    "price": 75,
     "image": "https://i.ebayimg.com/images/g/sNoAAeSwe1Bqu97i/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168740348630",
     "category": "other",
@@ -12890,7 +12890,7 @@ window.products = [
   {
     "id": 1075,
     "name": "59/75* Andrew Fischer - Panini Prizm 2026 - Minor League Player Of The Year!",
-    "price": 119.2,
+    "price": 149,
     "image": "https://i.ebayimg.com/images/g/r3YAAeSwoo9qu96P/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168740336000",
     "category": "baseball",
@@ -12902,7 +12902,7 @@ window.products = [
   {
     "id": 1076,
     "name": "/299* Andrew Fischer - Panini Prospect 2025 - Minor League Player Of The Year!",
-    "price": 79.2,
+    "price": 99,
     "image": "https://i.ebayimg.com/images/g/MEQAAeSwMYpqu94Z/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168740313838",
     "category": "other",
@@ -13610,7 +13610,7 @@ window.products = [
   {
     "id": 1135,
     "name": "LOT OF 24* 2025 Topps T205 RC Stars HOF Piedmont Sweet Caporal Souverign ID:Yelo",
-    "price": 15.18,
+    "price": 18.97,
     "image": "https://i.ebayimg.com/images/g/3A8AAeSw~CZqsWw0/s-l300.png",
     "url": "https://www.ebay.com/itm/168736496792",
     "category": "other",
@@ -14402,7 +14402,7 @@ window.products = [
   {
     "id": 1201,
     "name": "FULL 10 CARD BASE SET - 2026 Garbage Pail Kids Bizarre Competition Wave 4",
-    "price": 21.58,
+    "price": 26.97,
     "image": "https://i.ebayimg.com/images/g/BPQAAeSwf8Fqsb9l/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168705831910",
     "category": "pokemon",
@@ -14414,7 +14414,7 @@ window.products = [
   {
     "id": 1202,
     "name": "Card Tube Fighting #17 2026 Garbage Pail Kids WRAPPER Bizarre Competition Wave 4",
-    "price": 12.79,
+    "price": 15.99,
     "image": "https://i.ebayimg.com/images/g/6eMAAeSwdb9qsb8M/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168705828467",
     "category": "other",
@@ -14426,7 +14426,7 @@ window.products = [
   {
     "id": 1203,
     "name": "Toe Wrestling #16 - 2026 Garbage Pail Kids WRAPPER Bizarre Competitions Wave 4",
-    "price": 12.79,
+    "price": 15.99,
     "image": "https://i.ebayimg.com/images/g/W-kAAeSw7-Fqsb73/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168705828279",
     "category": "other",
@@ -14438,7 +14438,7 @@ window.products = [
   {
     "id": 1204,
     "name": "Zorbing #18 - 2026 Garbage Pail Kids WRAPPER Bizarre Competitions Wave 4",
-    "price": 12.79,
+    "price": 15.99,
     "image": "https://i.ebayimg.com/images/g/eqAAAeSw4ptqsb7p/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168705828092",
     "category": "other",
@@ -14450,7 +14450,7 @@ window.products = [
   {
     "id": 1205,
     "name": "Card Tube Fighting #17 2026 Garbage Pail Kids WRAPPER Bizarre Competition Wave 4",
-    "price": 12.79,
+    "price": 15.99,
     "image": "https://i.ebayimg.com/images/g/Y-cAAeSwf8pqsb7a/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168705827885",
     "category": "other",
@@ -14462,7 +14462,7 @@ window.products = [
   {
     "id": 1206,
     "name": "Face Slapping #20 - 2026 Garbage Pail Kids WRAPPER Bizarre Competitions Wave 4",
-    "price": 12.79,
+    "price": 15.99,
     "image": "https://i.ebayimg.com/images/g/k0cAAeSw4jxqsb69/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168705827596",
     "category": "other",
@@ -14474,7 +14474,7 @@ window.products = [
   {
     "id": 1207,
     "name": "Toe Wrestling #16 - 2026 Garbage Pail Kids WRAPPER Bizarre Competitions Wave 4",
-    "price": 12.79,
+    "price": 15.99,
     "image": "https://i.ebayimg.com/images/g/glAAAeSwuvJqsb5B/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168705823921",
     "category": "other",
@@ -14486,7 +14486,7 @@ window.products = [
   {
     "id": 1208,
     "name": "Zorbing #18 - 2026 Garbage Pail Kids WRAPPER Bizarre Competitions Wave 4",
-    "price": 12.79,
+    "price": 15.99,
     "image": "https://i.ebayimg.com/images/g/ZM0AAeSwnsxqsb4r/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168705820914",
     "category": "other",
@@ -14498,7 +14498,7 @@ window.products = [
   {
     "id": 1209,
     "name": "Face Slapping #20 - 2026 Garbage Pail Kids WRAPPER Bizarre Competitions Wave 4",
-    "price": 12.79,
+    "price": 15.99,
     "image": "https://i.ebayimg.com/images/g/ZaUAAeSwSbhqsb4Z/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168705818743",
     "category": "other",
@@ -14510,7 +14510,7 @@ window.products = [
   {
     "id": 1210,
     "name": "Ostrich Racing #19 - 2026 Garbage Pail Kids WRAPPER Bizarre Competitions Wave 4",
-    "price": 12.79,
+    "price": 15.99,
     "image": "https://i.ebayimg.com/images/g/d6wAAeSw2aZqsb4G/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168705816947",
     "category": "other",
@@ -14666,7 +14666,7 @@ window.products = [
   {
     "id": 1223,
     "name": "LOT OF 15* 2026 Disney Topps NOW Toy Story 5 Poster Card Pixar Inc #TS501",
-    "price": 71.2,
+    "price": 89,
     "image": "https://i.ebayimg.com/images/g/eTMAAeSw9dpqsXgM/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168705387289",
     "category": "topps-now",
@@ -14678,7 +14678,7 @@ window.products = [
   {
     "id": 1224,
     "name": "LOT OF 15* X-Men 97 Season 2 Poster Card  #XM01 2026  Marvel Topps Now",
-    "price": 71.2,
+    "price": 89,
     "image": "https://i.ebayimg.com/images/g/JhgAAeSwf8pqsXbT/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168705368330",
     "category": "topps-now",
@@ -14738,7 +14738,7 @@ window.products = [
   {
     "id": 1229,
     "name": "Guess Who? Milwaukee Brewers Edition SGA (***READ*** Damage)",
-    "price": 15.2,
+    "price": 19,
     "image": "https://i.ebayimg.com/images/g/TvYAAeSwBDhqsU~D/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168705082544",
     "category": "baseball",
@@ -15506,7 +15506,7 @@ window.products = [
   {
     "id": 1293,
     "name": "Fibby's Liar's Juice #7 CHROME - 2026 Topps Wacky Packages",
-    "price": 21.6,
+    "price": 27,
     "image": "https://i.ebayimg.com/images/g/ui4AAeSwqrhqpgsT/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168702871888",
     "category": "other",
@@ -16178,7 +16178,7 @@ window.products = [
   {
     "id": 1349,
     "name": "/50* Jhostynxon Garcia (RC) #25 - 2026 Topps Pristine MLB Baseball",
-    "price": 15.99,
+    "price": 19.99,
     "image": "https://i.ebayimg.com/images/g/oMAAAeSwpRJqo2a-/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168697020551",
     "category": "baseball",
@@ -16526,7 +16526,7 @@ window.products = [
   {
     "id": 1378,
     "name": "AUTO* Carson Williams (RC) #CRA-CWI  - 2026 Bowman Chrome Baseball MLB",
-    "price": 11.99,
+    "price": 14.99,
     "image": "https://i.ebayimg.com/images/g/YicAAeSwYyRqogZ~/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168694446950",
     "category": "baseball",
@@ -16538,7 +16538,7 @@ window.products = [
   {
     "id": 1379,
     "name": "/399* Gunnar Henderson #85 PULSAR PARALLEL REFRACTOR - 2026 Bowman Chrome MLB",
-    "price": 11.99,
+    "price": 14.99,
     "image": "https://i.ebayimg.com/images/g/SvQAAeSwaRxqogis/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168694446948",
     "category": "baseball",
@@ -16586,7 +16586,7 @@ window.products = [
   {
     "id": 1383,
     "name": "/150* Alfredo Duno #BCP-235 BLUE PARALLEL REFRACTOR - 1st 2026 Bowman Chrome Bas",
-    "price": 11.99,
+    "price": 14.99,
     "image": "https://i.ebayimg.com/images/g/VmIAAeSwxTRqoggy/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168694446944",
     "category": "baseball",
@@ -16694,7 +16694,7 @@ window.products = [
   {
     "id": 1392,
     "name": "Travis Bazzana #BB-21 BIG BREAK! REFRACTOR - 1st 2026 Bowman Chrome Baseball MLB",
-    "price": 11.99,
+    "price": 14.99,
     "image": "https://i.ebayimg.com/images/g/kvgAAeSw-N9qogwB/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168694446934",
     "category": "baseball",
@@ -16814,7 +16814,7 @@ window.products = [
   {
     "id": 1402,
     "name": "AUTO* Andrew Fischer PROSPECT DRAFT #PYS-AF 2025  2026 Panini Elite Milwaukee RC",
-    "price": 79.2,
+    "price": 99,
     "image": "https://i.ebayimg.com/images/g/8kkAAeSwEutqqXKD/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168690977872",
     "category": "other",
@@ -16898,7 +16898,7 @@ window.products = [
   {
     "id": 1409,
     "name": "171/249* Andrew Fischer #102 PARALLEL - 2026 Panini Donruss Baseball MLB",
-    "price": 15.98,
+    "price": 19.97,
     "image": "https://i.ebayimg.com/images/g/Yl4AAeSwGEZqndtb/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168686669135",
     "category": "baseball",
@@ -16970,7 +16970,7 @@ window.products = [
   {
     "id": 1415,
     "name": "Andrew Fischer #102 - BLUE OPTIC 2026 Panini Milwaukee Brewers Prospect",
-    "price": 11.99,
+    "price": 14.99,
     "image": "https://i.ebayimg.com/images/g/7rMAAeSwahRqpc3x/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168684155786",
     "category": "baseball",
@@ -16982,7 +16982,7 @@ window.products = [
   {
     "id": 1416,
     "name": "Andrew Fischer #102 - ORANGE OPTIC 2026 Panini Milwaukee Brewers Prospect",
-    "price": 11.99,
+    "price": 14.99,
     "image": "https://i.ebayimg.com/images/g/6fMAAeSweP9qpc3U/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168684153137",
     "category": "baseball",
@@ -16994,7 +16994,7 @@ window.products = [
   {
     "id": 1417,
     "name": "/199* Andrew Fischer #173 2026 Panini Elite PARALLEL Milwaukee Brewers Prospect",
-    "price": 14.39,
+    "price": 17.99,
     "image": "https://i.ebayimg.com/images/g/wM8AAeSwXz1qpc2c/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168684145424",
     "category": "baseball",
@@ -17006,7 +17006,7 @@ window.products = [
   {
     "id": 1418,
     "name": "/30* Andrew Fischer #17 - Pulse Foundry PARALLEL Milwaukee Brewers Prospect",
-    "price": 15.99,
+    "price": 19.99,
     "image": "https://i.ebayimg.com/images/g/VbgAAeSwFNNqpc0y/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168684141908",
     "category": "baseball",
@@ -17390,7 +17390,7 @@ window.products = [
   {
     "id": 1450,
     "name": "Mitchell &amp; Ness T-Shirt LG. Redemption - 2025 Topps Allen &amp; Ginter MLB Baseball",
-    "price": 23.98,
+    "price": 29.97,
     "image": "https://i.ebayimg.com/images/g/ZOsAAeSwqrhqpH8L/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168681792533",
     "category": "baseball",
@@ -17438,7 +17438,7 @@ window.products = [
   {
     "id": 1454,
     "name": "Albert Pujols #1 MITCHELL &amp; NESS BACK - 2025 Topps Allen &amp; Ginter MLB Baseball",
-    "price": 15.98,
+    "price": 19.97,
     "image": "https://i.ebayimg.com/images/g/6UMAAeSw32NqpH5n/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168681788447",
     "category": "baseball",
@@ -18734,7 +18734,7 @@ window.products = [
   {
     "id": 1562,
     "name": "Kade Anderson #BB-14 BIG BREAK!  - 2026 Bowman Chrome Baseball MLB",
-    "price": 11.99,
+    "price": 14.99,
     "image": "https://i.ebayimg.com/images/g/~ZsAAeSwMxxqogdF/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168677205643",
     "category": "baseball",
@@ -20402,7 +20402,7 @@ window.products = [
   {
     "id": 1701,
     "name": "101/250* Cam Ward #C-20 PARALLEL - 2025 Topps Resurgence Football NFL",
-    "price": 14.22,
+    "price": 17.77,
     "image": "https://i.ebayimg.com/images/g/O5kAAeSwaONqliCd/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168673460153",
     "category": "football",
@@ -21926,7 +21926,7 @@ window.products = [
   {
     "id": 1828,
     "name": "RELIC* Jesus Made #PJK-JM Blue Ice - 2026 Panini Donruss Baseball MLB",
-    "price": 16,
+    "price": 20,
     "image": "https://i.ebayimg.com/images/g/YlMAAeSwqX5qnNUB/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168667470172",
     "category": "baseball",
@@ -26750,7 +26750,7 @@ window.products = [
   {
     "id": 2230,
     "name": "09/25* Nick Bolton #99 GLITTER REFRACTOR PARALLEL - 2026 Topps NFL Flagship",
-    "price": 14.22,
+    "price": 17.77,
     "image": "https://i.ebayimg.com/images/g/58QAAeSwvW9qjMII/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168654154702",
     "category": "football",
@@ -28022,7 +28022,7 @@ window.products = [
   {
     "id": 2336,
     "name": "Andrew Fischer #102 LIBERTY FOIL - 2026 Panini Optic Donruss MLB Baseball",
-    "price": 14.22,
+    "price": 17.77,
     "image": "https://i.ebayimg.com/images/g/uEsAAeSwiipqlN8s/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168651650024",
     "category": "baseball",
@@ -29306,7 +29306,7 @@ window.products = [
   {
     "id": 2443,
     "name": "01/10* Vernon Maxwell REFRACTOR PARALLEL - 2026 Panini 90s Decades Multi-Sport",
-    "price": 15.99,
+    "price": 19.99,
     "image": "https://i.ebayimg.com/images/g/F~gAAeSwZPBqimM1/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168649828711",
     "category": "other",
@@ -29690,7 +29690,7 @@ window.products = [
   {
     "id": 2475,
     "name": "01/99* Randy Johnson #T10-RJ REFRACTOR - 2026 Panini 90s Decades Multi-Sport MLB",
-    "price": 14.22,
+    "price": 17.77,
     "image": "https://i.ebayimg.com/images/g/fi0AAeSw0DZqk1Xg/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168649018492",
     "category": "baseball",
@@ -31394,7 +31394,7 @@ window.products = [
   {
     "id": 2617,
     "name": "Bo Nix #91TF-31 PINK CRACKLE FOIL - 2026 Topps NFL Flagship",
-    "price": 15.98,
+    "price": 19.97,
     "image": "https://i.ebayimg.com/images/g/eOAAAeSw0zlqkk~1/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168647247204",
     "category": "football",
@@ -31886,7 +31886,7 @@ window.products = [
   {
     "id": 2658,
     "name": "Kyler Murray #PC-12 PRESSURE COOKERS REFRACTOR - 2026 Topps NFL Flagship",
-    "price": 14.22,
+    "price": 17.77,
     "image": "https://i.ebayimg.com/images/g/d9QAAeSwvr5qkiKh/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168646967213",
     "category": "football",
@@ -34142,7 +34142,7 @@ window.products = [
   {
     "id": 2846,
     "name": "Ja'Marr Chase #43 SAND GLITTER REFRACTOR - 2026 Topps NFL Flagship",
-    "price": 14.22,
+    "price": 17.77,
     "image": "https://i.ebayimg.com/images/g/8B0AAeSwOCtqjQuQ/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168637249699",
     "category": "football",
@@ -34478,7 +34478,7 @@ window.products = [
   {
     "id": 2874,
     "name": "1/50* Shawn Ross (CALL UP RC) PARALLEL 1st MLB HR - 2026 MLB Topps NOW Card 491",
-    "price": 15.83,
+    "price": 19.79,
     "image": "https://i.ebayimg.com/images/g/If8AAeSw7BNqg0tO/s-l300.png",
     "url": "https://www.ebay.com/itm/168636482742",
     "category": "topps-now",
@@ -35930,7 +35930,7 @@ window.products = [
   {
     "id": 2995,
     "name": "Bo Nix #91TC-31 MOJO REFRACTOR - 2026 Topps NFL Flagship",
-    "price": 12.2,
+    "price": 15.25,
     "image": "https://i.ebayimg.com/images/g/0D0AAeSwSGdqiRRe/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168631763291",
     "category": "football",
@@ -50702,7 +50702,7 @@ window.products = [
   {
     "id": 4226,
     "name": "LOT OF 4 - 2 SILVER 2 GOLD 2026 Chinese Zodiac Horse Coin Horse Design Silver",
-    "price": 12.79,
+    "price": 15.99,
     "image": "https://i.ebayimg.com/images/g/EAsAAeSwBGxqVZhy/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168534015006",
     "category": "coins",
@@ -57686,7 +57686,7 @@ window.products = [
   {
     "id": 4808,
     "name": "Jacob Misiorowski (RC) 11K OPENING DAY - 2026 MLB Topps NOW®  Card 4 IN-HAND",
-    "price": 15.18,
+    "price": 18.97,
     "image": "https://i.ebayimg.com/images/g/CGkAAeSw7Axpx3H~/s-l300.png",
     "url": "https://www.ebay.com/itm/168422247277",
     "category": "topps-now",
@@ -58334,7 +58334,7 @@ window.products = [
   {
     "id": 4862,
     "name": "Andrew Fischer #BCP-149 MOJO REFRACTOR - 2026 Topps Bowman MLB Baseball",
-    "price": 15.2,
+    "price": 19,
     "image": "https://i.ebayimg.com/images/g/Ng8AAeSwjr5qGhu2/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168414010797",
     "category": "baseball",
@@ -73910,7 +73910,7 @@ window.products = [
   {
     "id": 6160,
     "name": "1950/60s Vintage Enamel \"Graniteware\" Roasting Pan / Turkey Roaster With Lid",
-    "price": 44,
+    "price": 55,
     "image": "https://i.ebayimg.com/images/g/51EAAeSwC1Zp9PGV/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168346196379",
     "category": "other",
@@ -73922,7 +73922,7 @@ window.products = [
   {
     "id": 6161,
     "name": "1950/60s Vintage Enamel Water-Bath Canner Graniteware - Authentic Vintage Item",
-    "price": 24,
+    "price": 30,
     "image": "https://i.ebayimg.com/images/g/cdcAAeSwDe5p9Ov3/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168346160043",
     "category": "other",
@@ -79934,7 +79934,7 @@ window.products = [
   {
     "id": 6662,
     "name": "Truffletoot - Plushie Garten of Banban Characters Gift For Kids! ~28cm #B",
-    "price": 12,
+    "price": 15,
     "image": "https://i.ebayimg.com/images/g/oEMAAeSwM4Zp5UpD/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168318898708",
     "category": "other",
@@ -80282,7 +80282,7 @@ window.products = [
   {
     "id": 6691,
     "name": "31/50* AUTO RELIC Freddy Peralta 2023 Topps Pristine Around the Diamond #ADR-FP",
-    "price": 23.2,
+    "price": 29,
     "image": "https://i.ebayimg.com/images/g/D9cAAeSwTjZo4yZ0/s-l300.png",
     "url": "https://www.ebay.com/itm/168317117228",
     "category": "other",
@@ -80366,7 +80366,7 @@ window.products = [
   {
     "id": 6698,
     "name": "8/12* AUTO Sal Frelick #OP-SF - 2022 Onyx MLB Card Baseball",
-    "price": 28,
+    "price": 35,
     "image": "https://i.ebayimg.com/images/g/ISYAAeSwr75p4PPt/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168312552963",
     "category": "baseball",
@@ -89210,7 +89210,7 @@ window.products = [
   {
     "id": 7435,
     "name": "William Contreras / Jackson Chourio - 2025 MLB Topps NOW® - Card 835",
-    "price": 15.82,
+    "price": 19.77,
     "image": "https://i.ebayimg.com/images/g/DuQAAeSwkV5o5XyE/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168245368477",
     "category": "topps-now",
@@ -93170,7 +93170,7 @@ window.products = [
   {
     "id": 7765,
     "name": "(3 PACK) PLASTIC CLIPS - Slack Board Balance Trainer Spare Part (Gibbon)",
-    "price": 12,
+    "price": 15,
     "image": "https://i.ebayimg.com/images/g/tQkAAeSwAANpqi8N/s-l300.png",
     "url": "https://www.ebay.com/itm/168208933495",
     "category": "other",
@@ -97898,7 +97898,7 @@ window.products = [
   {
     "id": 8159,
     "name": "BLAKE PERKINS Signed Louisville Slugger Black Bat (JSA)  Milwaukee Brewers",
-    "price": 63.98,
+    "price": 79.97,
     "image": "https://i.ebayimg.com/images/g/JeAAAeSwFWxo7mW1/s-l300.png",
     "url": "https://www.ebay.com/itm/168149711608",
     "category": "baseball",
@@ -97982,7 +97982,7 @@ window.products = [
   {
     "id": 8166,
     "name": "PORYGON POCKET MONSTERS FREE MEMO STICKER YOU HAVE MAIL POKEMON JAPANESE RARE",
-    "price": 159.2,
+    "price": 199,
     "image": "https://i.ebayimg.com/images/g/DHEAAeSwcGNpgq-g/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168133600572",
     "category": "stickers",
@@ -98174,7 +98174,7 @@ window.products = [
   {
     "id": 8182,
     "name": "Freddy Peralta - Signed Louisville Slugger Black Bat (JSA)  Milwaukee Brewers",
-    "price": 103.99,
+    "price": 129.99,
     "image": "https://i.ebayimg.com/images/g/7cEAAeSwcmdo7mvk/s-l300.png",
     "url": "https://www.ebay.com/itm/168092402305",
     "category": "baseball",
@@ -102314,7 +102314,7 @@ window.products = [
   {
     "id": 8527,
     "name": "[ LOT OF 3 ] ~7\" Toy Crocodile Fidget Kids Toy Alligator 3D Printed Green/Blue",
-    "price": 15.96,
+    "price": 19.95,
     "image": "https://i.ebayimg.com/images/g/zRkAAOSwqUVoMHNf/s-l300.jpg",
     "url": "https://www.ebay.com/itm/167533376449",
     "category": "other",
@@ -112226,7 +112226,7 @@ window.products = [
   {
     "id": 9353,
     "name": "2 FOOT Flexible Snake! CHOOSE COLOR - 3D Printed Fun Fidget Toy Sensory For Kids",
-    "price": 15.2,
+    "price": 19,
     "image": "https://i.ebayimg.com/images/g/7YgAAOSwc~NmuQXY/s-l300.jpg",
     "url": "https://www.ebay.com/itm/166914335627",
     "category": "other",
@@ -112238,7 +112238,7 @@ window.products = [
   {
     "id": 9354,
     "name": "CHOOSE COLOR - Air Jordan 1 Sneaker Home Decor Pencil holder Planter 8 inches 3D",
-    "price": 21.28,
+    "price": 26.6,
     "image": "https://i.ebayimg.com/images/g/jqgAAOSwMiVmq9dS/s-l300.jpg",
     "url": "https://www.ebay.com/itm/166897828003",
     "category": "other",
@@ -112250,7 +112250,7 @@ window.products = [
   {
     "id": 9355,
     "name": "Octopus Planter (Burnt Titanium Color) 5” x  5” x 4.5” 3D Printed PLA",
-    "price": 14.4,
+    "price": 18,
     "image": "https://i.ebayimg.com/images/g/ZsQAAOSw40hmqDwv/s-l300.jpg",
     "url": "https://www.ebay.com/itm/166892964711",
     "category": "other",
@@ -114590,7 +114590,7 @@ window.products = [
   {
     "id": 9550,
     "name": "8x MINI PACKS Pokemon TCG Trick or Trade BOOster Bundle Lot 2022 Halloween Card",
-    "price": 23.99,
+    "price": 29.99,
     "image": "https://i.ebayimg.com/images/g/iQ0AAeSwbG9qbQWv/s-l300.png",
     "url": "https://www.ebay.com/itm/166521864089",
     "category": "pokemon",
@@ -116786,7 +116786,7 @@ window.products = [
   {
     "id": 9733,
     "name": "50 pcs Punch Balloons Balls Party Gift Favor Bag Kids Games Birthday Balloon 18\"",
-    "price": 15.11,
+    "price": 18.89,
     "image": "https://i.ebayimg.com/images/g/CRcAAOSwFGJm8eFi/s-l300.png",
     "url": "https://www.ebay.com/itm/166233334025",
     "category": "other",
