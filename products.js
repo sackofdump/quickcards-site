@@ -1,6 +1,18 @@
 window.products = [
   {
     "id": 1,
+    "name": "SHORT PRINT William Contreras - 2026 MLB Topps NOW Card 783-SP Milwaukee Brewers",
+    "price": 299,
+    "image": "https://i.ebayimg.com/images/g/tOYAAeSweiRq7hbm/s-l300.jpg",
+    "url": "https://www.ebay.com/itm/168902609517",
+    "category": "topps-now",
+    "badge": null,
+    "discount": null,
+    "numbered": false,
+    "stock": 1
+  },
+  {
+    "id": 2,
     "name": "Malachi Fields (RC) CAREER HIGH - 2026-27 NFL Topps NOW® - Card 149 PRE-SALE",
     "price": 5.94,
     "image": "https://i.ebayimg.com/images/g/POAAAeSw89drECkk/s-l300.png",
@@ -12,7 +24,7 @@ window.products = [
     "stock": 17
   },
   {
-    "id": 2,
+    "id": 3,
     "name": "Fernando Mendoza (RC) 1st NFL WIN - 2026-27 NFL Topps NOW® - Card 154 PRE-SALE",
     "price": 5.87,
     "image": "https://i.ebayimg.com/images/g/svoAAeSwU2VrEBcY/s-l300.png",
@@ -21,10 +33,10 @@ window.products = [
     "badge": null,
     "discount": null,
     "numbered": false,
-    "stock": 28
+    "stock": 22
   },
   {
-    "id": 3,
+    "id": 4,
     "name": "Fernando Mendoza (RC) 1st NFL TD - 2026-27 NFL Topps NOW® - Card 136 PRE-SALE",
     "price": 7.47,
     "image": "https://i.ebayimg.com/images/g/LOwAAeSw2kRrBMRd/s-l300.png",
@@ -36,21 +48,9 @@ window.products = [
     "stock": 10
   },
   {
-    "id": 4,
-    "name": "06/50* Jackson Chourio - WORLD SERIES Brewers 2026 MLB Topps NOW® - Card 813",
-    "price": 399,
-    "image": "https://i.ebayimg.com/images/g/JycAAeSwygdrBJDD/s-l300.jpg",
-    "url": "https://www.ebay.com/itm/168882731746",
-    "category": "topps-now",
-    "badge": null,
-    "discount": null,
-    "numbered": true,
-    "stock": 0
-  },
-  {
     "id": 5,
     "name": "05/10* Aaron Ashby WORLD SERIES - 2026 MLB Topps NOW® - Card 819 Brewers",
-    "price": 299,
+    "price": 254.15,
     "image": "https://i.ebayimg.com/images/g/h64AAeSwa6BrBJBQ/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168882730413",
     "category": "topps-now",
@@ -62,7 +62,7 @@ window.products = [
   {
     "id": 6,
     "name": "1/1* Milwaukee Brewers WORLD SERIES - 2026 MLB Topps NOW® - Card 815 ONE OF ONE",
-    "price": 9999,
+    "price": 8499.15,
     "image": "https://i.ebayimg.com/images/g/DgcAAeSwUuVrBJAN/s-l300.png",
     "url": "https://www.ebay.com/itm/168882729596",
     "category": "topps-now",
@@ -74,7 +74,7 @@ window.products = [
   {
     "id": 7,
     "name": "35/50* Robert Gasser WORLD SERIES - 2026 MLB Topps NOW® - Card 822",
-    "price": 399,
+    "price": 339.15,
     "image": "https://i.ebayimg.com/images/g/oowAAeSwjO1rAhCx/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168878637446",
     "category": "topps-now",
@@ -86,7 +86,7 @@ window.products = [
   {
     "id": 8,
     "name": "25/25* Jackson Chourio 2 RUN HR Post Record - 2026 MLB Topps NOW® - Card 758",
-    "price": 299,
+    "price": 254.15,
     "image": "https://i.ebayimg.com/images/g/VakAAeSww~1q6jg0/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168871579146",
     "category": "topps-now",
@@ -98,7 +98,7 @@ window.products = [
   {
     "id": 9,
     "name": "05/50* William Contreras WORLD SERIES Brewers - 2026 MLB Topps NOW® - Card 814",
-    "price": 399,
+    "price": 339.15,
     "image": "https://i.ebayimg.com/images/g/g6wAAeSw9FFq~cq2/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168871313820",
     "category": "topps-now",
@@ -110,7 +110,7 @@ window.products = [
   {
     "id": 10,
     "name": "2/5* William Contreras WORLD SERIES Brewers - 2026 MLB Topps NOW® - Card 814",
-    "price": 999,
+    "price": 849.15,
     "image": "https://i.ebayimg.com/images/g/xEUAAeSwcpVq~cqF/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168871312891",
     "category": "topps-now",
@@ -122,7 +122,7 @@ window.products = [
   {
     "id": 11,
     "name": "02/10* Aaron Ashby 18 SHUTOUT - 2026 MLB Topps NOW® - Card 824 WORLD SERIES",
-    "price": 699,
+    "price": 594.15,
     "image": "https://i.ebayimg.com/images/g/x7kAAeSwsz1q~cou/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168871311131",
     "category": "topps-now",
@@ -134,7 +134,7 @@ window.products = [
   {
     "id": 12,
     "name": "19/25* Tampa Bay Rays / Milwaukee Brewers - WS  2026 MLB Topps NOW® - Card 809",
-    "price": 399,
+    "price": 339.15,
     "image": "https://i.ebayimg.com/images/g/q-EAAeSwiTdq-1jJ/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168867140024",
     "category": "topps-now",
@@ -146,7 +146,7 @@ window.products = [
   {
     "id": 13,
     "name": "06/25* Jackson Chourio 1st PITCH HR - 2026 MLB Topps NOW®  Brewers - Card 791",
-    "price": 499,
+    "price": 424.15,
     "image": "https://i.ebayimg.com/images/g/RPcAAeSwJ3tq-1iC/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168867139358",
     "category": "topps-now",
@@ -158,7 +158,7 @@ window.products = [
   {
     "id": 14,
     "name": "01/25* Christian Yelich - 2026 MLB Topps NOW Milwaukee Brewers Card 782 PARALLEL",
-    "price": 299,
+    "price": 254.15,
     "image": "https://i.ebayimg.com/images/g/z9IAAeSwYQlq-1gi/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168867138128",
     "category": "topps-now",
@@ -170,7 +170,7 @@ window.products = [
   {
     "id": 15,
     "name": "05/25* Milwaukee Brewers WIN NLDS - 2026 MLB Topps NOW® - Card 774 PARALLEL",
-    "price": 379,
+    "price": 322.15,
     "image": "https://i.ebayimg.com/images/g/uHIAAeSwpt9q-1ds/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168867132495",
     "category": "topps-now",
@@ -182,7 +182,7 @@ window.products = [
   {
     "id": 16,
     "name": "34/50* PARALLEL  Jake Bauers / Garrett Mitchell HR 2026 MLB Topps NOW Card 793",
-    "price": 499,
+    "price": 424.15,
     "image": "https://i.ebayimg.com/images/g/M70AAeSwmjdq9lWu/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168858222506",
     "category": "topps-now",
@@ -194,7 +194,7 @@ window.products = [
   {
     "id": 17,
     "name": "14/25* PARALLEL  Jake Bauers - MVP 2026 MLB Topps NOW® - Brewers Card 796",
-    "price": 599,
+    "price": 509.15,
     "image": "https://i.ebayimg.com/images/g/1r0AAeSw7t5q9lVa/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168858221105",
     "category": "topps-now",
@@ -206,7 +206,7 @@ window.products = [
   {
     "id": 18,
     "name": "01/10* BLACK Jake Bauers GO AHEAD HR - 2026 MLB Topps NOW® - Brewers Card 792",
-    "price": 699,
+    "price": 594.15,
     "image": "https://i.ebayimg.com/images/g/JoYAAeSwIEpq9lUc/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168858220335",
     "category": "topps-now",
@@ -218,7 +218,7 @@ window.products = [
   {
     "id": 19,
     "name": "07/10* BLACK Jake Bauers / Garrett Mitchell B2B HR - 2026 MLB Topps NOW Card 793",
-    "price": 699,
+    "price": 594.15,
     "image": "https://i.ebayimg.com/images/g/wkMAAeSw6~hq9lTA/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168858218566",
     "category": "topps-now",
@@ -314,7 +314,7 @@ window.products = [
   {
     "id": 27,
     "name": "09/50* Milwaukee Brewers Perfect Bullpen - 2026 MLB Topps NOW® - Card 784",
-    "price": 495,
+    "price": 420.75,
     "image": "https://i.ebayimg.com/images/g/eDAAAeSwZGpq7hZs/s-l300.png",
     "url": "https://www.ebay.com/itm/168843736143",
     "category": "topps-now",
@@ -326,7 +326,7 @@ window.products = [
   {
     "id": 28,
     "name": "AUTO Sal Frelick #CPA-SF /99 2026 Topps Tier One - Clearly Perfect Autographs",
-    "price": 350,
+    "price": 297.5,
     "image": "https://i.ebayimg.com/images/g/z20AAeSwX-1q7QQi/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168841957840",
     "category": "other",
@@ -338,7 +338,7 @@ window.products = [
   {
     "id": 29,
     "name": "44/50* Brice Turang - 2026 MLB Topps NOW® Milwaukee Brewers - Card 780",
-    "price": 350,
+    "price": 297.5,
     "image": "https://i.ebayimg.com/images/g/kbwAAeSw21hq7QOU/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168841947459",
     "category": "topps-now",
@@ -1070,7 +1070,7 @@ window.products = [
   {
     "id": 90,
     "name": "PSA 10 - 1/1 Sal Frelick AUTO PRINTING PLATE Brewers 2024 BOWMAN ROOKIE #CRA-SF",
-    "price": 1950,
+    "price": 1657.5,
     "image": "https://i.ebayimg.com/images/g/N6YAAeSwndRq61eW/s-l300.png",
     "url": "https://www.ebay.com/itm/168838428024",
     "category": "graded",
@@ -2330,7 +2330,7 @@ window.products = [
   {
     "id": 195,
     "name": "33/50* Jackson Chourio 2 RUN HR Post Record - 2026 MLB Topps NOW® - Card 758",
-    "price": 550,
+    "price": 467.5,
     "image": "https://i.ebayimg.com/images/g/dsQAAeSwpzNq6jhj/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168835778192",
     "category": "topps-now",
@@ -2342,7 +2342,7 @@ window.products = [
   {
     "id": 196,
     "name": "05/25* William Contreras GO AHEAD HR Postseason 2026 MLB Topps NOW® - Card 759",
-    "price": 750,
+    "price": 637.5,
     "image": "https://i.ebayimg.com/images/g/dKUAAeSwk3pq6jgA/s-l300.jpg",
     "url": "https://www.ebay.com/itm/168835776145",
     "category": "topps-now",
@@ -3974,7 +3974,7 @@ window.products = [
   {
     "id": 332,
     "name": "AUTO RELIC* Sal Frelick #PJA-SF Milwaukee Brewers Autograph World Series",
-    "price": 299,
+    "price": 254.15,
     "image": "https://i.ebayimg.com/images/g/OyQAAeSw03Nq3PSU/s-l300.png",
     "url": "https://www.ebay.com/itm/168814136623",
     "category": "baseball",
