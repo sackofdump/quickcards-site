@@ -14,14 +14,14 @@ window.products = [
   {
     "id": 2,
     "name": "Fernando Mendoza (RC) 1st NFL WIN - 2026-27 NFL Topps NOW® - Card 154 PRE-SALE",
-    "price": 5.47,
+    "price": 5.87,
     "image": "https://i.ebayimg.com/images/g/svoAAeSwU2VrEBcY/s-l300.png",
     "url": "https://www.ebay.com/itm/168900241380",
     "category": "topps-now",
     "badge": null,
     "discount": null,
     "numbered": false,
-    "stock": 12
+    "stock": 29
   },
   {
     "id": 3,
