@@ -537,7 +537,7 @@ window.products = [
     "badge": null,
     "discount": null,
     "numbered": false,
-    "stock": 2
+    "stock": 0
   },
   {
     "id": 46,
@@ -3901,7 +3901,7 @@ window.products = [
   },
   {
     "id": 326,
-    "name": "Aaron Ashby WORLD SERIES - 2026 MLB Topps NOW�� - Card 819 Brewers PRE-SALE",
+    "name": "Aaron Ashby WORLD SERIES - 2026 MLB Topps NOW® - Card 819 Brewers PRE-SALE",
     "price": 19.79,
     "image": "https://i.ebayimg.com/images/g/HJIAAeSwVVBq3lF0/s-l300.png",
     "url": "https://www.ebay.com/itm/168816076607",
