@@ -21,7 +21,7 @@ window.products = [
     "badge": null,
     "discount": null,
     "numbered": false,
-    "stock": 14
+    "stock": 13
   },
   {
     "id": 3,
@@ -69,7 +69,7 @@ window.products = [
     "badge": null,
     "discount": null,
     "numbered": false,
-    "stock": 16
+    "stock": 13
   },
   {
     "id": 7,
@@ -100729,7 +100729,7 @@ window.products = [
   },
   {
     "id": 8395,
-    "name": "10 CHARMS! NUMBER BLOCKS - Shoes Charms High Quality FREE SHIPPING",
+    "name": "10 CHARMS! NUMBER BLOCKS - Shoes Charms High Quality",
     "price": 8.5,
     "image": "https://i.ebayimg.com/images/g/rI4AAeSwIDlopTfW/s-l300.jpg",
     "url": "https://www.ebay.com/itm/167707069452",
@@ -100737,7 +100737,7 @@ window.products = [
     "badge": null,
     "discount": null,
     "numbered": false,
-    "stock": 5
+    "stock": 0
   },
   {
     "id": 8396,
@@ -102561,7 +102561,7 @@ window.products = [
     "badge": null,
     "discount": null,
     "numbered": false,
-    "stock": 2
+    "stock": 0
   },
   {
     "id": 8548,
