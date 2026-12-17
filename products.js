@@ -141,7 +141,7 @@ window.products = [
     "badge": null,
     "discount": null,
     "numbered": false,
-    "stock": 5
+    "stock": 4
   },
   {
     "id": 13,
@@ -38185,7 +38185,7 @@ window.products = [
   },
   {
     "id": 3183,
-    "name": "Luis Lara (CALL UP RC) 1st MLB HR 22-0 - 2026 MLB Topps NOW�� - Card 568 IN HAND",
+    "name": "Luis Lara (CALL UP RC) 1st MLB HR 22-0 - 2026 MLB Topps NOW® - Card 568 IN HAND",
     "price": 9.44,
     "image": "https://i.ebayimg.com/images/g/tvQAAeSwxZRqhgSS/s-l300.png",
     "url": "https://www.ebay.com/itm/168626264374",
@@ -74397,7 +74397,7 @@ window.products = [
     "badge": null,
     "discount": null,
     "numbered": true,
-    "stock": 1
+    "stock": 0
   },
   {
     "id": 6201,
@@ -75645,7 +75645,7 @@ window.products = [
     "badge": null,
     "discount": null,
     "numbered": true,
-    "stock": 1
+    "stock": 0
   },
   {
     "id": 6305,
