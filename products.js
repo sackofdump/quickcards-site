@@ -9,7 +9,7 @@ window.products = [
     "badge": null,
     "discount": null,
     "numbered": false,
-    "stock": 16
+    "stock": 15
   },
   {
     "id": 2,
@@ -57,7 +57,7 @@ window.products = [
     "badge": null,
     "discount": null,
     "numbered": false,
-    "stock": 10
+    "stock": 9
   },
   {
     "id": 6,
@@ -273,7 +273,7 @@ window.products = [
     "badge": null,
     "discount": null,
     "numbered": false,
-    "stock": 8
+    "stock": 6
   },
   {
     "id": 24,
@@ -76382,14 +76382,14 @@ window.products = [
   {
     "id": 6366,
     "name": "Mikaela Shiffrin USA OLYMPICS - 2026 Olympics Topps NOW® - Card 13",
-    "price": 5,
+    "price": 19.77,
     "image": "https://i.ebayimg.com/images/g/0EQAAeSwNwtplmZ5/s-l300.png",
     "url": "https://www.ebay.com/itm/168325101240",
     "category": "topps-now",
     "badge": null,
     "discount": null,
     "numbered": false,
-    "stock": 0
+    "stock": 1
   },
   {
     "id": 6367,
@@ -97425,7 +97425,7 @@ window.products = [
     "badge": null,
     "discount": null,
     "numbered": false,
-    "stock": 8
+    "stock": 7
   },
   {
     "id": 8120,
