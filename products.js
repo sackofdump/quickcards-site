@@ -95305,7 +95305,7 @@ window.products = [
   },
   {
     "id": 7943,
-    "name": "#168 Julio Rodr��guez - 2026 Topps Series 1 - Base Card - MLB Baseball",
+    "name": "#168 Julio Rodríguez - 2026 Topps Series 1 - Base Card - MLB Baseball",
     "price": 2.24,
     "image": "https://i.ebayimg.com/images/g/52cAAeSwqZhpklhN/s-l300.png",
     "url": "https://www.ebay.com/itm/168162227590",
