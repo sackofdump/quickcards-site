@@ -405,7 +405,7 @@ window.products = [
     "badge": null,
     "discount": null,
     "numbered": false,
-    "stock": 26
+    "stock": 24
   },
   {
     "id": 35,
