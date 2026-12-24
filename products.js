@@ -302,14 +302,14 @@ window.products = [
   {
     "id": 26,
     "name": "Josh Allen 100th Regular Season WIN - 2026-27 NFL Topps NOW® - Card 179 PRE-SALE",
-    "price": 4.17,
+    "price": 4.97,
     "image": "https://i.ebayimg.com/images/g/6RoAAeSwOUtrKXC1/s-l300.png",
     "url": "https://www.ebay.com/itm/168941276413",
     "category": "topps-now",
     "badge": null,
     "discount": null,
     "numbered": false,
-    "stock": 9
+    "stock": 8
   },
   {
     "id": 27,
@@ -417,7 +417,7 @@ window.products = [
     "badge": null,
     "discount": null,
     "numbered": false,
-    "stock": 22
+    "stock": 20
   },
   {
     "id": 36,
