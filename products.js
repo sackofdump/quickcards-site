@@ -9,7 +9,7 @@ window.products = [
     "badge": null,
     "discount": null,
     "numbered": false,
-    "stock": 16
+    "stock": 12
   },
   {
     "id": 2,
@@ -33,7 +33,7 @@ window.products = [
     "badge": null,
     "discount": null,
     "numbered": false,
-    "stock": 15
+    "stock": 14
   },
   {
     "id": 4,
@@ -81,7 +81,7 @@ window.products = [
     "badge": null,
     "discount": null,
     "numbered": false,
-    "stock": 10
+    "stock": 8
   },
   {
     "id": 8,
@@ -105,7 +105,7 @@ window.products = [
     "badge": null,
     "discount": null,
     "numbered": false,
-    "stock": 9
+    "stock": 7
   },
   {
     "id": 10,
@@ -429,7 +429,7 @@ window.products = [
     "badge": null,
     "discount": null,
     "numbered": false,
-    "stock": 13
+    "stock": 12
   },
   {
     "id": 37,
@@ -441,7 +441,7 @@ window.products = [
     "badge": null,
     "discount": null,
     "numbered": false,
-    "stock": 9
+    "stock": 7
   },
   {
     "id": 38,
@@ -585,7 +585,7 @@ window.products = [
     "badge": null,
     "discount": null,
     "numbered": false,
-    "stock": 6
+    "stock": 5
   },
   {
     "id": 50,
@@ -4634,7 +4634,7 @@ window.products = [
   {
     "id": 387,
     "name": "William Contreras WORLD SERIES Brewers - 2026 MLB Topps NOW® - Card 814 IN HAND",
-    "price": 19.97,
+    "price": 16.49,
     "image": "https://i.ebayimg.com/images/g/WH8AAeSwyhVq3QMf/s-l300.png",
     "url": "https://www.ebay.com/itm/168814203013",
     "category": "topps-now",
@@ -66957,7 +66957,7 @@ window.products = [
     "badge": null,
     "discount": null,
     "numbered": false,
-    "stock": 1
+    "stock": 0
   },
   {
     "id": 5581,
