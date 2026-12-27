@@ -26,14 +26,14 @@ window.products = [
   {
     "id": 3,
     "name": "LeBron James/Bronny James Jr. - 2026-27 NBA Topps NOW® - Card 167 PRE-SALE",
-    "price": 6.47,
+    "price": 6.77,
     "image": "https://i.ebayimg.com/images/g/Q-QAAeSwh9lrMF8w/s-l300.png",
     "url": "https://www.ebay.com/itm/168950549816",
     "category": "topps-now",
     "badge": null,
     "discount": null,
     "numbered": false,
-    "stock": 0
+    "stock": 18
   },
   {
     "id": 4,
@@ -69,7 +69,7 @@ window.products = [
     "badge": null,
     "discount": null,
     "numbered": false,
-    "stock": 10
+    "stock": 9
   },
   {
     "id": 7,
@@ -489,7 +489,7 @@ window.products = [
     "badge": null,
     "discount": null,
     "numbered": false,
-    "stock": 7
+    "stock": 6
   },
   {
     "id": 42,
@@ -681,7 +681,7 @@ window.products = [
     "badge": null,
     "discount": null,
     "numbered": false,
-    "stock": 1
+    "stock": 0
   },
   {
     "id": 58,
