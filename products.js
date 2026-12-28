@@ -33,7 +33,7 @@ window.products = [
     "badge": null,
     "discount": null,
     "numbered": false,
-    "stock": 12
+    "stock": 10
   },
   {
     "id": 4,
@@ -45,7 +45,7 @@ window.products = [
     "badge": null,
     "discount": null,
     "numbered": false,
-    "stock": 13
+    "stock": 10
   },
   {
     "id": 5,
@@ -99686,7 +99686,7 @@ window.products = [
   {
     "id": 8308,
     "name": "10 CHARMS ! NUMBER BLOCKS - Shoes Charms High Quality Kids Gifts Birthday Gift",
-    "price": 16.99,
+    "price": 14.44,
     "image": "https://i.ebayimg.com/images/g/qHoAAeSw1mBrMZGL/s-l300.jpg",
     "url": "https://www.ebay.com/itm/167707069452",
     "category": "charms",
@@ -101498,7 +101498,7 @@ window.products = [
   {
     "id": 8459,
     "name": "10 CHARMS! NUMBERBLOCKS - Shoes Charms High Quality Kids Gifts Birthday",
-    "price": 14.99,
+    "price": 12.74,
     "image": "https://i.ebayimg.com/images/g/iGQAAeSwS49rMZFp/s-l300.jpg",
     "url": "https://www.ebay.com/itm/167436076885",
     "category": "charms",
