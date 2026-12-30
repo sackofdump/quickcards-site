@@ -86,14 +86,14 @@ window.products = [
   {
     "id": 8,
     "name": "Bryce Eldridge (RC) Rookie - 2026 MLB Living Set® - Card 957 Giants PRE-SALE",
-    "price": 3.97,
+    "price": 4.24,
     "image": "https://i.ebayimg.com/images/g/mD0AAeSwhBhrMARE/s-l300.png",
     "url": "https://www.ebay.com/itm/168950063090",
     "category": "baseball",
     "badge": null,
     "discount": null,
     "numbered": false,
-    "stock": 5
+    "stock": 17
   },
   {
     "id": 9,
@@ -537,7 +537,7 @@ window.products = [
     "badge": null,
     "discount": null,
     "numbered": false,
-    "stock": 2
+    "stock": 1
   },
   {
     "id": 46,
@@ -4653,7 +4653,7 @@ window.products = [
     "badge": null,
     "discount": null,
     "numbered": false,
-    "stock": 18
+    "stock": 17
   },
   {
     "id": 389,
