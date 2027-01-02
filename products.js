@@ -117445,7 +117445,7 @@ window.products = [
   },
   {
     "id": 9788,
-    "name": "MINT Pokémon TCG Snow Leaf Badge Evolving Skies 159/203 Uncommon",
+    "name": "MINT Pok��mon TCG Snow Leaf Badge Evolving Skies 159/203 Uncommon",
     "price": 1.84,
     "image": "https://i.ebayimg.com/images/g/4BoAAOSwTdJjxya6/s-l300.jpg",
     "url": "https://www.ebay.com/itm/165891932620",
